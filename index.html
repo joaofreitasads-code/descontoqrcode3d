@@ -275,7 +275,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
 const LINK_CHECKOUT = 'https://appdigitalhub.com.br/c/9B8C60FA';
 const PRECO = '27';          // preço desta oferta
 const PRECO_ANTES = 37;      // preço da oferta anterior (para mostrar a economia)
-const LINK_RECUSA = '';      // opcional: para onde vai quem clicar em "Não, obrigado" (vazio = esconde o link)
+const LINK_RECUSA = 'https://gestao3d-coral.vercel.app/?upsell';      // opcional: para onde vai quem clicar em "Não, obrigado" (vazio = esconde o link)
 /* ============================== */
 document.querySelectorAll('.pv').forEach(e=>e.textContent=PRECO);
 document.getElementById('eco').textContent=Math.max(0,PRECO_ANTES-parseFloat(PRECO));document.getElementById('antes').textContent=PRECO_ANTES;
